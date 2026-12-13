@@ -13,7 +13,9 @@
 | `luci-app-opera-proxy` | LuCI: таблица инстансов (состояние, настройки, проверка прокси), журнал | `all` |
 | `luci-i18n-opera-proxy-ru` | русский перевод интерфейса | `all` |
 
-Форматы: **`.ipk`** - OpenWrt 24.10 (opkg), **`.apk`** - OpenWrt 25.12 (apk).
+Форматы:  
+**`.ipk`** - OpenWrt 24.10 (opkg);  
+**`.apk`** - OpenWrt 25.12 (apk).  
 Архитектуры по умолчанию: `mipsel_24kc`, `mips_24kc`, `arm_cortex-a7_neon-vfpv4`, `aarch64_cortex-a53`, `x86_64`.
 
 ## Скриншоты

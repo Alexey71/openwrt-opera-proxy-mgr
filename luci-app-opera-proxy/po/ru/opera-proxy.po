@@ -1,0 +1,624 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: luci-app-opera-proxy\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/main.js
+msgid "Opera Proxy"
+msgstr "Opera Proxy"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/main.js
+msgid "Opera Proxy for OpenWrt with LuCI control panel: several named instances, runtime status of each instance, per-instance proxy test and logs."
+msgstr "Opera Proxy для OpenWrt с панелью управления в LuCI: несколько именованных экземпляров, состояние каждого экземпляра, проверка прокси и журнал."
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/main.js
+msgid "Service"
+msgstr "Служба"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/main.js
+msgid "Logs"
+msgstr "Журнал"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Expecting a duration with a unit, e.g. 30s, 1m30s or 4h"
+msgstr "Требуется указать единицу измерения времени, например 30s, 1m30s или 4h"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Expecting an integer greater than 0"
+msgstr "Требуется целое число больше 0"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Expecting a URL starting with http:// or https://"
+msgstr "Требуется URL, начинающийся с http:// или https://"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Expecting scheme://[login:password@]host[:port], where scheme is http, https, socks5 or socks5h"
+msgstr "Требуется формат схема://[логин:пароль@]хост[:порт], где схема - http, https, socks5 или socks5h"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Expecting a domain name, e.g. example.com"
+msgstr "Требуется доменное имя, например example.com"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Each entry must start with dns://, https://, tls:// or tcp:// and contain no spaces or commas"
+msgstr "Запись должна начинаться с dns://, https://, tls:// или tcp:// и не содержать пробелов и запятых"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Each pattern must not contain spaces, commas or quotes"
+msgstr "Шаблон не должен содержать пробелов, запятых и кавычек"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Bind address %s is already used by the enabled instance \"%s\""
+msgstr "Адрес %s уже используется включённым экземпляром \"%s\""
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Cannot enable: bind address %s is already used by the enabled instance \"%s\""
+msgstr "Нельзя включить: адрес %s уже используется включённым экземпляром \"%s\""
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "The number of instances is limited to %d"
+msgstr "Число экземпляров ограничено: %d"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Only Latin letters, digits and underscore are allowed"
+msgstr "Допустимы только латинские буквы, цифры и знак подчёркивания"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Instance \"%s\" already exists"
+msgstr "Экземпляр \"%s\" уже существует"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "MB"
+msgstr "МБ"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "%ds"
+msgstr "%dс"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "%dm %ds"
+msgstr "%dм %dс"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "%dh %dm"
+msgstr "%dч %dм"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "%dd %dh"
+msgstr "%dд %dч"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Running"
+msgstr "Работает"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Stopped"
+msgstr "Остановлен"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Disabled"
+msgstr "Отключено"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "IP unknown"
+msgstr "IP неизвестен"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "No IP"
+msgstr "нет IP"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Changes are saved but not applied yet: the state will change after applying the settings"
+msgstr "Изменения сохранены, но не применены: состояние изменится после применения настроек"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Running. Server assigned by SurfEasy: %s"
+msgstr "Работает. Сервер, назначенный SurfEasy: %s"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Restart"
+msgstr "Перезапустить"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Test"
+msgstr "Тест"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Edit"
+msgstr "Изменить"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Delete"
+msgstr "Удалить"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Total Available"
+msgstr "Всего доступно"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Status read failed:"
+msgstr "Не удалось прочитать состояние:"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "unknown error"
+msgstr "неизвестная ошибка"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "No action executed yet"
+msgstr "Действия ещё не выполнялись"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Operation failed"
+msgstr "Операция не выполнена"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Testing proxy of instance %s via %s %s ..."
+msgstr "Проверка прокси экземпляра %s через %s %s ..."
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Empty response from test target"
+msgstr "Пустой ответ от тестового сервера"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Proxy test of instance %s succeeded. Exit IP: %s"
+msgstr "Проверка прокси экземпляра %s прошла успешно. Выходной IP: %s"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Disabling autostart ..."
+msgstr "Отключение автозапуска ..."
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Enabling autostart ..."
+msgstr "Включение автозапуска ..."
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Autostart disabled"
+msgstr "Автозапуск отключён"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Autostart enabled"
+msgstr "Автозапуск включён"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Executing action: %s ..."
+msgstr "Выполняется действие: %s ..."
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Last action completed: %s"
+msgstr "Последнее действие завершено: %s"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Instances"
+msgstr "Экземпляры"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Add instance"
+msgstr "Добавить экземпляр"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Instance %s"
+msgstr "Экземпляр %s"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Add"
+msgstr "Добавить"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Instance name"
+msgstr "Имя экземпляра"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "SOCKS5"
+msgstr "SOCKS5"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "HTTP"
+msgstr "HTTP"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Name"
+msgstr "Имя"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Start this instance. An instance without this flag is not started"
+msgstr "Запускать этот экземпляр. Экземпляр без этого флажка не запускается"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "State"
+msgstr "Состояние"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Proxy"
+msgstr "Прокси"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "General"
+msgstr "Основные"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "API"
+msgstr "API"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Server"
+msgstr "Сервер"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Bind address"
+msgstr "Bind address"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Proxy listen address (default \"127.0.0.1:18080\")"
+msgstr "Адрес, на котором прокси принимает соединения (по умолчанию \"127.0.0.1:18080\")"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Proxy mode"
+msgstr "Proxy mode"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Proxy server mode (default \"HTTP\")"
+msgstr "Режим прокси-сервера (по умолчанию \"HTTP\")"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Country"
+msgstr "Country"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "EU - Europe"
+msgstr "EU - Европа"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "AM - Americas"
+msgstr "AM - Америка"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "AS - Asia"
+msgstr "AS - Азия"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Desired proxy location (default \"EU\")"
+msgstr "Желаемое расположение прокси (по умолчанию \"EU\")"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Bootstrap DNS"
+msgstr "Bootstrap DNS"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "List of DNS/DoH/DoT resolvers for initial discovery of SurfEasy API address"
+msgstr "Список DNS/DoH/DoT-резолверов для первичного определения адреса SurfEasy API"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Supported schemes are: dns://, https://, tls://, tcp://"
+msgstr "Поддерживаемые схемы: dns://, https://, tls://, tcp://"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Examples: https://1.1.1.1/dns-query, tls://9.9.9.9:853"
+msgstr "Примеры: https://1.1.1.1/dns-query, tls://9.9.9.9:853"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Leave empty to use the built-in list:"
+msgstr "Оставьте пустым, чтобы использовать встроенный список:"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "CA file"
+msgstr "CA file"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Use custom CA certificate bundle file"
+msgstr "Использовать собственные файлы сертификатов CA"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Fake SNI"
+msgstr "Fake SNI"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Domain name to use as SNI in outbound TLS and tunneled TLS ClientHello where possible"
+msgstr "Доменное имя, используемое как SNI во внешнем и туннелируемом TLS ClientHello"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Init retries"
+msgstr "Init retries"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Number of attempts for initialization steps (0 = unlimited)"
+msgstr "Число попыток инициализации (0 - без ограничений)"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Init retry interval"
+msgstr "Init retry interval"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Delay between initialization retries (default 5s)"
+msgstr "Интервал между повторными попытками инициализации (по умолчанию 5s)"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Discover repeat"
+msgstr "Discover repeat"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Number of repeated discover requests to aggregate and deduplicate (default 1)"
+msgstr "Число повторных запросов обнаружения, результаты которых объединяются и очищаются от дубликатов (по умолчанию 1)"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Verbosity"
+msgstr "Verbosity"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "10 - debug"
+msgstr "10 - отладка"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "20 - info"
+msgstr "20 - информация"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "30 - warning"
+msgstr "30 - предупреждения"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "40 - error"
+msgstr "40 - ошибки"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "50 - critical"
+msgstr "50 - критические"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "60 - silent (no output)"
+msgstr "60 - без вывода"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Logging verbosity (default 20 - info)"
+msgstr "Уровень детализации журнала (по умолчанию 20 - информация)"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "API address override"
+msgstr "API address override"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Override IP address of api2.sec-tunnel.com"
+msgstr "Переопределяет IP-адрес api2.sec-tunnel.com"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "API client type"
+msgstr "API client type"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Client type reported to SurfEasy API (default \"se0316\")"
+msgstr "Тип клиента, сообщаемый SurfEasy API (по умолчанию \"se0316\")"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "API client version"
+msgstr "API client version"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Client version reported to SurfEasy API (default \"Stable 114.0.5282.21\")"
+msgstr "Версия клиента, сообщаемая SurfEasy API (по умолчанию \"Stable 114.0.5282.21\")"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "API login"
+msgstr "API login"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "SurfEasy API login (default \"se0316\")"
+msgstr "Логин SurfEasy API (по умолчанию \"se0316\")"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "API password"
+msgstr "API password"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "SurfEasy API password (default \"SILrMEPBmJuhomxWkfm3JalqHX2Eheg1YhlEZiMh8II\")"
+msgstr "Пароль SurfEasy API (по умолчанию \"SILrMEPBmJuhomxWkfm3JalqHX2Eheg1YhlEZiMh8II\")"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "API user agent"
+msgstr "API user agent"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "User agent reported to SurfEasy API"
+msgstr "User-Agent, сообщаемый SurfEasy API"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "(default \"%s\")"
+msgstr "(по умолчанию \"%s\")"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "API proxy"
+msgstr "API proxy"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Additional proxy server used to access SurfEasy API"
+msgstr "Дополнительный прокси-сервер для доступа к SurfEasy API"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Format: &lt;http|https|socks5|socks5h&gt;://[login:password@]host[:port]"
+msgstr "Формат: &lt;http|https|socks5|socks5h&gt;://[логин:пароль@]хост[:порт]"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "API proxy candidates file"
+msgstr "API proxy candidates file"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Path to text file with candidate proxy servers for SurfEasy API access, one per line;"
+msgstr "Путь к текстовому файлу с прокси-серверами-кандидатами для доступа к SurfEasy API, по одному в строке;"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Proxies are tried in order until init/discover succeeds"
+msgstr "Прокси перебираются по порядку, пока инициализация/обнаружение не завершится успешно"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "API proxy list URL"
+msgstr "API proxy list URL"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "URL of a text file with candidate proxy servers for SurfEasy API access;"
+msgstr "URL текстового файла с прокси-серверами-кандидатами для доступа к SurfEasy API;"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Falls back to the candidates file above if download fails"
+msgstr "Если загрузка не удалась, используется файл с кандидатами, указанный выше"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "API proxy parallel tests"
+msgstr "API proxy parallel tests"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Number of API proxy candidates tested in parallel when the candidates file is used (default 15)"
+msgstr "Число прокси-кандидатов для API, проверяемых параллельно, когда используется файл с кандидатами (по умолчанию 15)"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Upstream proxy"
+msgstr "Upstream proxy"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Sets base proxy to use for all dial-outs"
+msgstr "Базовый прокси для всех исходящих подключений"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Examples: http://user:password@192.168.1.1:3128, socks5://10.0.0.1:1080"
+msgstr "Примеры: http://логин:пароль@192.168.1.1:3128, socks5://10.0.0.1:1080"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Override proxy address"
+msgstr "Override proxy address"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Use fixed proxy address instead of server address returned by SurfEasy API"
+msgstr "Использовать фиксированный адрес прокси вместо адреса сервера, возвращаемого SurfEasy API"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Proxy blacklist file"
+msgstr "Proxy blacklist file"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Path to file with blacklisted proxy addresses, one host[:port] per line"
+msgstr "Путь к файлу с адресами прокси из чёрного списка, по одному host[:port] в строке"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Proxy bypass"
+msgstr "Proxy bypass"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "List of destination host or URL patterns that should bypass proxying and connect directly;"
+msgstr "Список шаблонов хостов или URL назначения, к которым подключаться напрямую, минуя прокси;"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Matching is case-insensitive and supports * in hostnames"
+msgstr "Сравнение без учёта регистра, в именах хостов поддерживается *"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Server selection"
+msgstr "Server selection"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "first"
+msgstr "первый"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "random"
+msgstr "случайный"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "fastest"
+msgstr "быстрый"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Server selection policy (first/random/fastest) (default fastest)"
+msgstr "Политика выбора сервера: первый/случайный/быстрый (по умолчанию быстрый)"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Server selection timeout"
+msgstr "Server selection timeout"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Timeout given for server selection function to produce result (default 1m0s)"
+msgstr "Время, отведённое на выбор сервера (по умолчанию 1m0s)"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Server selection download limit"
+msgstr "Server selection download limit"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Restrict amount of downloaded data per connection by fastest server selection (0 = unlimited)"
+msgstr "Ограничение объёма данных, загружаемых за одно соединение при выборе самого быстрого сервера (0 - без ограничений)"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Server selection test URL"
+msgstr "Server selection test URL"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "URL used for download benchmark by fastest server selection policy"
+msgstr "URL для тестовой загрузки при выборе самого быстрого сервера"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Endpoint refresh interval"
+msgstr "Endpoint refresh interval"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Login refresh interval (default 4h0m0s)"
+msgstr "Интервал обновления авторизации (по умолчанию 4h0m0s)"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Refresh retry interval"
+msgstr "Refresh retry interval"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Login refresh retry interval (default 5s)"
+msgstr "Интервал повторной попытки обновления авторизации (по умолчанию 5s)"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Request timeout"
+msgstr "Request timeout"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Timeout for network operations (default 30s)"
+msgstr "Тайм-аут сетевых операций (по умолчанию 30s)"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "RSS"
+msgstr "RSS"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Uptime"
+msgstr "Время работы"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
+msgid "Start enabled instances on boot"
+msgstr "Запускать включённые экземпляры при загрузке системы"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/logs.js
+msgid "No opera-proxy log entries yet"
+msgstr "В журнале пока нет записей opera-proxy"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/logs.js
+msgid "Unable to read logs"
+msgstr "Не удалось прочитать журнал"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/logs.js
+msgid "No instances configured"
+msgstr "Экземпляры не настроены"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/logs.js
+msgid "Instance is not running"
+msgstr "Экземпляр не запущен"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/logs.js
+msgid "Instance is registered but not running"
+msgstr "Экземпляр зарегистрирован, но не работает"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/logs.js
+msgid "Unable to read the service command line"
+msgstr "Не удалось получить командную строку службы"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/logs.js
+msgid "New entries"
+msgstr "Новые записи"
+
+#: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/logs.js
+msgid "Service command line"
+msgstr "Командная строка службы"

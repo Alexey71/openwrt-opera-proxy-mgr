@@ -42,7 +42,7 @@
 | `TAG` | `latest` | конкретный релиз, например `TAG=v1.30.0-1` |
 | `LANGS` | `ru` | языки перевода через пробел; `LANGS=""` - без перевода |
 | `WITH_LUCI` | `1` | `WITH_LUCI=0` - только бинарник и сервис, без веб-интерфейса |
-| `REPO` | `PaWill68/openwrt-opera-proxy-multi` | откуда брать релизы |
+| `REPO` | `PaWill68/openwrt-opera-proxy-mgr` | откуда брать релизы |
 | `PKG_ARCH` | определяется сам | принудительно указать архитектуру пакетов, например `PKG_ARCH=aarch64_cortex-a53` |
 
 Пример: `curl -fsSL <адрес> | WITH_LUCI=0 sh`.
@@ -58,7 +58,7 @@
 
 Вывод терминала при удачной установке:
 
-    root@router:~# curl -fsSL https://raw.githubusercontent.com/PaWill68/openwrt-opera-proxy-multi/master/scripts/install.sh | sh
+    root@router:~# curl -fsSL https://raw.githubusercontent.com/PaWill68/openwrt-opera-proxy-mgr/master/scripts/install.sh | sh
     Менеджер пакетов: opkg (.ipk), архитектура пакетов: aarch64_cortex-a53
       % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
                                      Dload  Upload  Total   Spent   Left   Speed

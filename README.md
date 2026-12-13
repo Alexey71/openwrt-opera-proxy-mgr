@@ -18,9 +18,9 @@
 
 ## Скриншоты
 
-Скриншоты будут добавлены позже в docs/screenshots/, например:
-![Службы: таблица инстансов](docs/screenshots/service.png)
-![Журнал](docs/screenshots/logs.png)
+| Службы: таблица инстансов | Журнал |
+|---|---|
+| ![Службы](docs/screenshots/service.png) | ![Журнал](docs/screenshots/logs.png) |
 
 ## Установка
 

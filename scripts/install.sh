@@ -2,7 +2,7 @@
 # Установка opera-proxy + LuCI + русский перевод из релиза GitHub.
 # Сам определяет менеджер пакетов (opkg -> .ipk, apk -> .apk) и архитектуру роутера.
 #
-#   curl -fsSL https://raw.githubusercontent.com/PaWill68/openwrt-opera-proxy-multi/master/scripts/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/PaWill68/openwrt-opera-proxy-mgr/master/scripts/install.sh | sh
 #
 # Параметры (переменные окружения):
 #   TAG=v1.30.0-2       конкретный релиз (по умолчанию: последний)
@@ -13,7 +13,7 @@
 # Пример:  curl -fsSL <URL> | TAG=v1.30.0-2 WITH_LUCI=0 sh
 set -u
 
-REPO="${REPO:-PaWill68/openwrt-opera-proxy-multi}"
+REPO="${REPO:-PaWill68/openwrt-opera-proxy-mgr}"
 TAG="${TAG:-latest}"
 LANGS="${LANGS-ru}"
 WITH_LUCI="${WITH_LUCI:-1}"

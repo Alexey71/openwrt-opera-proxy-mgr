@@ -32,7 +32,7 @@
 нужные файлы из последнего релиза и устанавливает бинарник, веб-интерфейс LuCI и русский перевод.
 Выполните на роутере (по SSH):
 
-    curl -fsSL https://raw.githubusercontent.com/PaWill68/openwrt-opera-proxy-multi/master/scripts/install.sh | sh
+    curl -fsSL https://raw.githubusercontent.com/PaWill68/openwrt-opera-proxy-mgr/master/scripts/install.sh | sh
 
 
 Параметры передаются переменными окружения перед `sh`:

@@ -1,15 +1,15 @@
 name: Build packages
 
 # Что делает:
-#   lint     -- проверки репозитория (на каждый push/PR);
-#   prepare  -- определяет версию upstream и номер ревизии пакета;
-#   binary   -- собирает бинарник opera-proxy из исходников Alexey71/opera-proxy под каждую архитектуру;
-#   package  -- упаковывает бинарник + init + config и LuCI-приложение (+ русский перевод)
+#   lint     - проверки репозитория (на каждый push/PR);
+#   prepare  - определяет версию upstream и номер ревизии пакета;
+#   binary   - собирает бинарник opera-proxy из исходников Alexey71/opera-proxy под каждую архитектуру;
+#   package  - упаковывает бинарник + init + config и LuCI-приложение (+ русский перевод)
 #               в .ipk (OpenWrt 24.10) и .apk (OpenWrt 25.12) через OpenWrt SDK;
-#   release  -- публикует все файлы в GitHub Release.
+#   release  - публикует все файлы в GitHub Release.
 #
 # Запуск:
-#   * тег vX.Y.Z или vX.Y.Z-N  (X.Y.Z -- версия upstream, N -- ревизия пакета, по умолчанию 1);
+#   * тег vX.Y.Z или vX.Y.Z-N  (X.Y.Z - версия upstream, N - ревизия пакета, по умолчанию 1);
 #   * вручную: Actions -> Build packages -> Run workflow.
 
 on:
@@ -111,7 +111,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # arch -- архитектура пакетов OpenWrt (должна совпадать с `opkg print-architecture`).
+        # arch - архитектура пакетов OpenWrt (должна совпадать с `opkg print-architecture`).
         # Чтобы добавить архитектуру, добавьте строку здесь и такое же значение в matrix job `package`.
         include:
           - { arch: mipsel_24kc,              goarch: mipsle, gomips: softfloat, goarm: "",  upx: "true"  }
@@ -148,7 +148,7 @@ jobs:
           ls -l opera-proxy
           file opera-proxy || true
 
-      - name: "Проверка версии (только x86_64 — его можно запустить на раннере)"
+      - name: "Проверка версии (только x86_64 - его можно запустить на раннере)"
         if: matrix.arch == 'x86_64'
         env:
           UP_TAG: ${{ needs.prepare.outputs.upstream_tag }}
@@ -157,7 +157,7 @@ jobs:
           echo "бинарник сообщает: '$out'"
           case "$out" in
             *"$UP_TAG"*) ;;
-            *) echo "::error::версия бинарника '$out' не содержит '$UP_TAG' -- проверьте -X main.version"; exit 1 ;;
+            *) echo "::error::версия бинарника '$out' не содержит '$UP_TAG' - проверьте -X main.version"; exit 1 ;;
           esac
 
       - name: UPX
@@ -246,7 +246,7 @@ jobs:
           FEEDNAME: ${{ env.FEEDNAME }}
           PACKAGES: opera-proxy luci-app-opera-proxy
           # По умолчанию действие проверяет init-скрипты через shfmt (табы вместо пробелов) и
-          # необходимость refresh патчей -- это правила репозитория openwrt/packages, не наши.
+          # необходимость refresh патчей - это правила репозитория openwrt/packages, не наши.
           NO_SHFMT_CHECK: "1"
           NO_REFRESH_CHECK: "1"
 

@@ -15,7 +15,7 @@
 
 Форматы:\
 **`.ipk`** - OpenWrt 24.10 (opkg)\
-**`.apk`** - OpenWrt 25.12 (apk)- не тестировался\
+**`.apk`** - OpenWrt 25.12 (apk)\
 Архитектуры по умолчанию: `mipsel_24kc`, `mips_24kc`, `arm_cortex-a7_neon-vfpv4`, `aarch64_cortex-a53`, `x86_64`.
 
 ## Скриншоты

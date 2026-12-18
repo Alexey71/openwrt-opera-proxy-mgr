@@ -56,8 +56,9 @@
 запускает `opera-proxy -version`: менеджер пакетов проверяет только имя архитектуры, а не то, что процессор умеет выполнять
 бинарник, и при несовпадении вы увидите предупреждение вместо молчаливо нерабочей установки.
 
+Вывод терминала при удачной установке:
 <details>
-  <summary>Вывод терминала при удачной установке:</summary>
+  <summary>Нажмите, чтобы раскрыть подробности</summary>
 
     root@OpenWrt:~# curl -fsSL https://raw.githubusercontent.com/PaWill68/openwrt-opera-proxy-mgr/master/scripts/install.sh | sh
     Менеджер пакетов: apk (.apk), архитектура пакетов: aarch64_cortex-a53 aarch64

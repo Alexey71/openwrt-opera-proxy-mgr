@@ -31,7 +31,7 @@ PROG="/usr/bin/opera-proxy"
 CFG="opera-proxy"
 
 # Адрес, который бинарник слушает без -bind-address.
-DEFAULT_BIND="127.0.0.1:18080"
+DEFAULT_BIND="0.0.0.0:18080"
 
 _sec=""
 _target=""

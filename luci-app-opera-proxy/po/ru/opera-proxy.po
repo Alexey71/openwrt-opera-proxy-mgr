@@ -272,8 +272,8 @@ msgid "Bind address"
 msgstr "Bind address"
 
 #: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
-msgid "Proxy listen address (default \"127.0.0.1:18080\")"
-msgstr "Адрес, на котором прокси принимает соединения (по умолчанию \"127.0.0.1:18080\")"
+msgid "Proxy listen address (default \"0.0.0.0:18080\")"
+msgstr "Адрес, на котором прокси принимает соединения (по умолчанию \"0.0.0.0:18080\")"
 
 #: luci-app-opera-proxy/htdocs/luci-static/resources/view/opera-proxy/service.js
 msgid "Proxy mode"

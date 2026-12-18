@@ -4,7 +4,7 @@ var CFG = 'opera-proxy';
 
 var MAX_INSTANCES = 10;
 
-var DEFAULT_BIND = '127.0.0.1:18080';
+var DEFAULT_BIND = '0.0.0.0:18080';
 
 var _uci = null;
 var _ui = null;
@@ -1331,9 +1331,9 @@ return L.Class.extend({
         o = taboption('general', form.Value, 'bind_address', _('Bind address'));
         o.datatype = 'hostport';
         o.validate = validateBindUnique;
-        o.placeholder = '127.0.0.1:18080';
+        o.placeholder = '0.0.0.0:18080';
         o.rmempty = true;
-        o.description = _('Proxy listen address (default "127.0.0.1:18080")');
+        o.description = _('Proxy listen address (default "0.0.0.0:18080")');
 
         o = taboption('general', form.ListValue, 'socks_mode', _('Proxy mode'));
         o.value('', _('HTTP'));

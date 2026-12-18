@@ -1599,7 +1599,10 @@ return L.Class.extend({
                                     'grid-template-rows: auto auto; ' +
                                     'grid-auto-flow: column; gap: 4px; }' +
             '.opera-svc .opera-mode { display: inline-block; min-width: 8.5ch; }' +
-            '.opera-svc .opera-dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }';
+            '.opera-svc .opera-dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }' +
+            '.opera-svc .cbi-value-last { display: flex; align-items: center; gap: 10px; margin-left: -10px; }' +
+            '.opera-svc .cbi-value-last .cbi-value-field { order: 1; float: none; width: auto; flex: none; }' +
+            '.opera-svc .cbi-value-last .cbi-value-title { order: 2; float: none; width: auto; text-align: left; white-space: nowrap; }';
 
         this._root = E('div', { 'class': 'opera-svc' }, [
             E('style', {}, css),

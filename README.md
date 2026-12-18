@@ -56,41 +56,44 @@
 запускает `opera-proxy -version`: менеджер пакетов проверяет только имя архитектуры, а не то, что процессор умеет выполнять
 бинарник, и при несовпадении вы увидите предупреждение вместо молчаливо нерабочей установки.
 
-Вывод терминала при удачной установке:
+<details>
+  <summary>Вывод терминала при удачной установке:</summary>
 
-    root@router:~# curl -fsSL https://raw.githubusercontent.com/PaWill68/openwrt-opera-proxy-mgr/master/scripts/install.sh | sh
-    Менеджер пакетов: opkg (.ipk), архитектура пакетов: aarch64_cortex-a53
+    root@OpenWrt:~# curl -fsSL https://raw.githubusercontent.com/PaWill68/openwrt-opera-proxy-mgr/master/scripts/install.sh | sh
+    Менеджер пакетов: apk (.apk), архитектура пакетов: aarch64_cortex-a53 aarch64
       % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
                                      Dload  Upload  Total   Spent   Left   Speed
-    100  33872   0  33872   0      0  30524      0           00:01              0
+    100  33872 100  33872   0      0  69664      0                              0
     Контрольные суммы: загружен SHA256SUMS
-    Загрузка: opera-proxy_1.32.0-r1_aarch64_cortex-a53.ipk
+    Загрузка: opera-proxy-1.33.0-r1_aarch64_cortex-a53.apk
       % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
                                      Dload  Upload  Total   Spent   Left   Speed
-      0      0   0      0   0      0      0      0           00:02              0
-    100  3.05M 100  3.05M   0      0 820.4k      0   00:03   00:03              0
-    Загрузка: luci-app-opera-proxy_1.32.0-r1_all.ipk
+      0      0   0      0   0      0      0      0                              0
+    100  3.03M 100  3.03M   0      0 795.3k      0   00:03   00:03         850.0k
+    Загрузка: luci-app-opera-proxy-1.33.0-r1_all.apk
       % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
                                      Dload  Upload  Total   Spent   Left   Speed
-      0      0   0      0   0      0      0      0           00:02              0
-    100  15824 100  15824   0      0   4712      0   00:03   00:03              0
-    Загрузка: luci-i18n-opera-proxy-ru_1.32.0-r1_all.ipk
+      0      0   0      0   0      0      0      0                              0
+    100  16427 100  16427   0      0  24012      0                              0
+    Загрузка: luci-i18n-opera-proxy-ru-1.33.0-r1_all.apk
       % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
                                      Dload  Upload  Total   Spent   Left   Speed
-      0      0   0      0   0      0      0      0           00:03              0
-    100   5180 100   5180   0      0   1364      0   00:03   00:03              0
-    Установка (opkg)...
-    Installing opera-proxy (1.32.0-r1) to root...
-    Installing luci-app-opera-proxy (1.32.0-r1) to root...
-    Installing luci-i18n-opera-proxy-ru (1.32.0-r1) to root...
-    Configuring opera-proxy.
-    Configuring luci-app-opera-proxy.
-    Configuring luci-i18n-opera-proxy-ru.
+      0      0   0      0   0      0      0      0                              0
+    100   5012 100   5012   0      0   7790      0                              0
+    Установка (apk)...
+    (1/3) Installing opera-proxy (1.33.0-r1)
+      Executing opera-proxy-1.33.0-r1.post-install
+    (2/3) Installing luci-app-opera-proxy (1.33.0-r1)
+      Executing luci-app-opera-proxy-1.33.0-r1.post-install
+    (3/3) Installing luci-i18n-opera-proxy-ru (1.33.0-r1)
+      Executing luci-i18n-opera-proxy-ru-1.33.0-r1.post-install
+    OK: 211.3 MiB in 325 packages
     
-    Готово: opera-proxy v1.32.0 (aarch64_cortex-a53) установлен.
+    Готово: opera-proxy v1.33.0 (aarch64_cortex-a53) установлен.
     Веб-интерфейс: LuCI -> Службы -> Opera Proxy (при необходимости обновите страницу через Ctrl+F5).
     Статус службы: /etc/init.d/opera-proxy status
-    root@router:~#
+    root@OpenWrt:~#
+</details>
 
 ### Ручная установка
 
